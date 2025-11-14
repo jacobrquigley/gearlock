@@ -1,0 +1,6 @@
+# Confluence to Markdown Converter Requirements
+# No external dependencies required - uses Python standard library only
+
+# Optional: for development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
